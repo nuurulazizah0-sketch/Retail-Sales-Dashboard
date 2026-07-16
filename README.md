@@ -243,10 +243,10 @@ Retail-Sales-Dashboard
 │   └── Dashboard Preview.pdf
 │
 ├── SQL
-│   ├── 01_Database_Setup.sql
-│   ├── 02_Data_Cleaning.sql
-│   ├── 03_Data_Validation.sql
-│   └── 04_Business_Analysis.sql
+│   ├── Database_Setup.sql
+│   ├── Data_Cleaning.sql
+│   ├── Data_Validation.sql
+│   └── Business_Analyst.sql
 │
 ├── Documentation
 │   ├── Business_Request.md
